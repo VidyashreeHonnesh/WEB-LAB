@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Apex Arena 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>Apex Arena 2026</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#games" class="nav-link">Games</a>
+        <a href="index.html#rules" class="nav-link">Tournament Rules</a>
+        <a href="register.html" class="btn btn-primary">Register Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="register-main">
+    <div class="container">
+      <!-- Registration Header -->
+      <div class="register-header">
+        <span class="section-eyebrow">Apex Arena 2026</span>
+        <h1>Tournament Registration</h1>
+        <p class="section-subtitle">
+          Select your game, choose an eligible registration mode, complete captain and roster details, and submit to generate your official Tournament Registration Pass.
+        </p>
+      </div>
+
+      <!-- URL Query Parameter Feedback -->
+      <div id="url-game-alert" class="alert-banner hidden" role="status"></div>
+
+      <!-- Registration Form Section -->
+      <section id="registration-form-section">
+        <form id="registration-form" method="POST" action="api/register.php" novalidate>
+          <div class="register-layout">
+            <!-- Left Column: Form Inputs -->
+            <div>
+              <!-- 1. Game Selection & Mode -->
+              <div class="form-card">
+                <h2 class="form-section-title">1. Game &amp; Registration Mode</h2>
+                <p class="form-section-desc">
+                  Supported modes, team-size limits, and entry fees update automatically based on your selected game.
+                </p>
+
+                <div class="form-group">
+                  <label for="game-select">Select Game <span class="required-star">*</span></label>
+                  <select id="game-select" name="game" class="form-control">
+                    <option value="">-- Choose a tournament game --</option>
+                  </select>
+                  <span class="field-error" id="error-game"></span>
+                </div>
+
+                <div class="form-group">
+                  <label>Registration Mode <span class="required-star">*</span></label>
+                  <div class="mode-options">
+                    <div class="mode-option">
+                      <input type="radio" id="mode-solo" name="mode" value="Solo">
+                      <label for="mode-solo" class="mode-label">
+                        <span class="mode-title">Solo Registration</span>
+                        <span class="mode-hint">Individual entry (1 player total)</span>
+                      </label>
+                    </div>
+                    <div class="mode-option">
+                      <input type="radio" id="mode-squad" name="mode" value="Squad">
+                      <label for="mode-squad" class="mode-label">
+                        <span class="mode-title">Squad Registration</span>
+                        <span class="mode-hint">Full team roster (Captain + teammates)</span>
+                      </label>
+                    </div>
+                  </div>
+                  <span class="field-error" id="error-mode"></span>
+                </div>
+              </div>
+
+              <!-- 2. Captain Details -->
+              <div class="form-card">
+                <h2 class="form-section-title">2. Captain Details</h2>
+                <p class="form-section-desc">
+                  The captain serves as the primary point of contact and counts as Player 1 on the official roster.
+                </p>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="captain-name">Captain Full Name <span class="required-star">*</span></label>
+                    <input type="text" id="captain-name" name="captainName" class="form-control" placeholder="e.g. Aarav Sharma" autocomplete="name">
+                    <span class="field-error" id="error-captainName"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="captain-ign">In-Game Name (IGN) <span class="required-star">*</span></label>
+                    <input type="text" id="captain-ign" name="captainIgn" class="form-control" placeholder="e.g. Vortex#99">
+                    <span class="field-error" id="error-captainIgn"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="captain-rank">Current Rank / Tier or Role <span class="required-star">*</span></label>
+                    <input type="text" id="captain-rank" name="captainRank" class="form-control" placeholder="e.g. Ascendant / IGL">
+                    <span class="field-error" id="error-captainRank"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="captain-email">Email Address <span class="required-star">*</span></label>
+                    <input type="email" id="captain-email" name="captainEmail" class="form-control" placeholder="captain@example.com" autocomplete="email">
+                    <span class="field-error" id="error-captainEmail"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="captain-phone">Phone Number (10 digits) <span class="required-star">*</span></label>
+                  <input type="tel" id="captain-phone" name="captainPhone" class="form-control" placeholder="e.g. 9876543210" maxlength="10" inputmode="numeric">
+                  <span class="field-error" id="error-captainPhone"></span>
+                </div>
+              </div>
+
+              <!-- 3. Team Details (Squad Only) -->
+              <div class="form-card hidden" id="team-details-section">
+                <h2 class="form-section-title">3. Team Details</h2>
+                <p class="form-section-desc">
+                  Provide your official squad name. Captain details are automatically linked from Section 2.
+                </p>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="team-name">Team Name <span class="required-star">*</span></label>
+                    <input type="text" id="team-name" name="teamName" class="form-control" placeholder="e.g. Apex Phantoms">
+                    <span class="field-error" id="error-teamName"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="team-captain-display">Team Captain (Synced)</label>
+                    <input type="text" id="team-captain-display" class="form-control" readonly placeholder="Auto-filled from Captain Details">
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Dynamic Squad Roster (Squad Only) -->
+              <div class="form-card hidden" id="squad-roster-section">
+                <div class="roster-header-bar">
+                  <div>
+                    <h2 class="form-section-title">4. Squad Roster</h2>
+                    <p class="form-section-desc" style="margin-bottom: 0;">
+                      Captain is Player 1. Add teammates to meet the required team size.
+                    </p>
+                  </div>
+                  <span class="roster-slots-badge" id="roster-slots-badge">0 / 0 Players</span>
+                </div>
+
+                <div id="roster-limit-warning" class="alert-banner alert-warning hidden" role="alert"></div>
+
+                <div class="roster-list" id="roster-list">
+                  <!-- Player 1 (Captain - Read-Only, Cannot Be Removed) -->
+                  <div class="roster-player-card captain-card" id="captain-roster-card">
+                    <div class="roster-player-top">
+                      <span class="player-badge">Player 1</span>
+                      <span class="captain-tag">Team Captain</span>
+                    </div>
+                    <div class="roster-fields-grid">
+                      <div>
+                        <label>Full Name</label>
+                        <input type="text" id="roster-captain-name" class="form-control" readonly placeholder="Synced from Captain">
+                      </div>
+                      <div>
+                        <label>In-Game Name (IGN)</label>
+                        <input type="text" id="roster-captain-ign" class="form-control" readonly placeholder="Synced from Captain">
+                      </div>
+                      <div>
+                        <label>Rank / Role</label>
+                        <input type="text" id="roster-captain-rank" class="form-control" readonly placeholder="Synced from Captain">
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Dynamic Additional Players Container -->
+                  <div id="additional-players-list"></div>
+                </div>
+
+                <span class="field-error" id="error-roster" style="margin-bottom: 0.75rem;"></span>
+
+                <button type="button" id="add-player-btn" class="btn btn-secondary">
+                  + Add Player
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Column: Live Entry Fee Summary & Submit -->
+            <aside class="summary-sidebar">
+              <div class="fee-summary-card">
+                <h2>Entry Fee Summary</h2>
+
+                <div class="fee-rows">
+                  <div class="fee-row">
+                    <span class="fee-row-label">Selected Game</span>
+                    <span class="fee-row-value" id="summary-game">Not Selected</span>
+                  </div>
+                  <div class="fee-row">
+                    <span class="fee-row-label">Registration Mode</span>
+                    <span class="fee-row-value" id="summary-mode">--</span>
+                  </div>
+                  <div class="fee-row">
+                    <span class="fee-row-label">Registered Players</span>
+                    <span class="fee-row-value" id="summary-players">0</span>
+                  </div>
+                  <div class="fee-row">
+                    <span class="fee-row-label">Fee Rate</span>
+                    <span class="fee-row-value" id="summary-rate">&#8377;0</span>
+                  </div>
+                </div>
+
+                <div class="fee-total-box">
+                  <span class="fee-total-label">Total Entry Fee</span>
+                  <span class="fee-total-amount" id="summary-total">&#8377;0</span>
+                </div>
+
+                <div id="form-error-banner" class="alert-banner alert-danger hidden" role="alert"></div>
+
+                <button type="submit" id="submit-btn" class="btn btn-primary btn-block">
+                  Submit Registration
+                </button>
+              </div>
+            </aside>
+          </div>
+        </form>
+      </section>
+
+      <!-- Official Tournament Registration Pass (Shown Only After Server Confirmation) -->
+      <section id="registration-pass-section" class="pass-wrapper hidden" aria-live="polite">
+        <article class="pass-card">
+          <div class="pass-header">
+            <div class="pass-brand">
+              <span class="brand-mark" aria-hidden="true">AA</span>
+              <div>
+                <h2 class="pass-brand-title">Apex Arena 2026</h2>
+                <p class="pass-brand-sub" id="pass-game-mode">Official Tournament Pass</p>
+              </div>
+            </div>
+
+            <div class="pass-status-group">
+              <span class="status-badge-confirmed">&#10003; REGISTRATION CONFIRMED</span>
+              <div class="pass-team-id" id="pass-team-id">ESP-2026-0000</div>
+            </div>
+          </div>
+
+          <div class="pass-body">
+            <div class="pass-summary-grid" id="pass-summary-grid"></div>
+
+            <h3 class="pass-section-heading">Official Match Roster</h3>
+            <div class="table-responsive">
+              <table class="roster-table">
+                <thead>
+                  <tr>
+                    <th>Player #</th>
+                    <th>Full Name</th>
+                    <th>In-Game Name</th>
+                    <th>Rank / Role</th>
+                  </tr>
+                </thead>
+                <tbody id="pass-roster-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="pass-footer">
+            <div>
+              <strong>Registered On:</strong> <span id="pass-timestamp">--</span><br>
+              <strong>Registration ID:</strong> <span id="pass-footer-id">--</span>
+            </div>
+            <div>
+              <strong>Apex Arena 2026</strong> &mdash; Official Entry Confirmed.<br>
+              Fair-Play Reminder: Keep this pass ready for match check-in. No account sharing or unauthorized software.
+            </div>
+          </div>
+        </article>
+
+        <div class="pass-actions">
+          <button type="button" id="print-pass-btn" class="btn btn-primary">
+            Print / Save Pass as PDF
+          </button>
+          <a href="index.html" class="btn btn-secondary">
+            Back to Home
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 Apex Arena 2026. All rights reserved.</span>
+        <span>Fair-Play Statement: All participants agree to abide by anti-cheat and sportsmanship rules.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery CDN + Shared Script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
