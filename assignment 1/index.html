@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vidyashree Honnesh — Computer Science Engineering student at Bangalore Institute of Technology, Bengaluru. Personal portfolio showcasing education, technical expertise, and academic projects.">
+    <title>Vidyashree Honnesh — Computer Science Engineering Portfolio</title>
+
+    <!-- Editorial & Body Typography (with system fallbacks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a class="skip-link" href="#overview">Skip to content</a>
+
+    <!-- =========================================================
+         NAVIGATION BAR
+         ========================================================= -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <!-- Personal Monogram Identity Mark -->
+            <a href="#overview" class="brand-mark" aria-label="Vidyashree Honnesh Home">
+                <span class="monogram" aria-hidden="true">VH</span>
+                <span class="brand-text">Vidyashree Honnesh</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#overview" class="nav-link active">Overview</a></li>
+                    <li><a href="#journey" class="nav-link">My Journey</a></li>
+                    <li><a href="#expertise" class="nav-link">Expertise</a></li>
+                    <li><a href="#work" class="nav-link">Selected Work</a></li>
+                    <li><a href="#beyond" class="nav-link">Beyond Work</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-expanded="false"
+                aria-controls="mobile-nav"
+                aria-label="Toggle navigation menu"
+            >
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+            <ul class="mobile-nav-list">
+                <li><a href="#overview" class="mobile-nav-link active">Overview</a></li>
+                <li><a href="#journey" class="mobile-nav-link">My Journey</a></li>
+                <li><a href="#expertise" class="mobile-nav-link">Expertise</a></li>
+                <li><a href="#work" class="mobile-nav-link">Selected Work</a></li>
+                <li><a href="#beyond" class="mobile-nav-link">Beyond Work</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- =========================================================
+             HERO SECTION — OVERVIEW
+             ========================================================= -->
+        <section id="overview" class="section hero-section">
+            <div class="container">
+                <!-- Editorial Top Metadata Bar -->
+                <div class="hero-meta-bar reveal">
+                    <span class="meta-tag">Engineering Fresher &middot; Computer Science</span>
+                    <span class="meta-location">Bengaluru, Karnataka</span>
+                </div>
+
+                <!-- Large Typographic Name Display -->
+                <div class="hero-title-block reveal">
+                    <h1 class="hero-name">
+                        Vidyashree<br>
+                        <span class="hero-name-indent">Honnesh<span class="accent-dot">.</span></span>
+                    </h1>
+                </div>
+
+                <!-- Asymmetric Editorial Grid Below Name -->
+                <div class="hero-grid">
+                    <div class="hero-narrative reveal">
+                        <p class="hero-designation">
+                            B.E. Computer Science &amp; Engineering &mdash; Bangalore Institute of Technology
+                        </p>
+                        <p class="hero-statement">
+                            Motivated and enthusiastic Computer Science Engineering student seeking an entry-level opportunity to apply technical knowledge, problem-solving skills, and programming abilities in a professional environment. Eager to learn new technologies and contribute to organizational growth.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#work" class="btn btn-primary smooth-scroll">
+                                Explore My Work
+                                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+                            </a>
+                            <a href="#contact" class="btn btn-outline smooth-scroll">
+                                Get in Touch
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Editorial Identity & Academic Plate (Replaces generic portrait/resume header) -->
+                    <aside class="hero-plate reveal" aria-label="Academic Profile Summary">
+                        <div class="plate-header">
+                            <span class="plate-index">PROFILE // 01</span>
+                            <span class="plate-badge">Class of 2028</span>
+                        </div>
+                        <div class="plate-monogram" aria-hidden="true">
+                            <span>VH</span>
+                        </div>
+                        <dl class="plate-stats">
+                            <div class="stat-row">
+                                <dt>Current CGPA</dt>
+                                <dd>8.28 / 10</dd>
+                            </div>
+                            <div class="stat-row">
+                                <dt>Core Focus</dt>
+                                <dd>DBMS, Data Structures, Web &amp; Python</dd>
+                            </div>
+                            <div class="stat-row">
+                                <dt>Languages</dt>
+                                <dd>Kannada, English, Hindi</dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             MY JOURNEY SECTION — VERTICAL TIMELINE
+             ========================================================= -->
+        <section id="journey" class="section journey-section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-eyebrow">01 / Academic Path</span>
+                    <h2 class="section-title">My Journey</h2>
+                    <p class="section-intro">
+                        A chronological record of my academic foundation in Computer Science and foundational studies across Karnataka.
+                    </p>
+                </header>
+
+                <div class="timeline">
+                    <!-- Entry 1 -->
+                    <article class="timeline-item timeline-left reveal">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">Expected Graduation: 2028</span>
+                            <h3 class="timeline-title">Bachelor of Engineering &ndash; Computer Science &amp; Engineering</h3>
+                            <p class="timeline-org">Bangalore Institute of Technology, Bengaluru</p>
+                            <p class="timeline-desc">
+                                Pursuing undergraduate engineering studies with a current CGPA of 8.28 / 10, focusing on Database Management Systems, Data Structures, programming in C and Python, and web application development.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Entry 2 -->
+                    <article class="timeline-item timeline-right reveal">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">PUC / Diploma</span>
+                            <h3 class="timeline-title">Pre-University / Diploma Education</h3>
+                            <p class="timeline-org">Government Polytechnic College, Kalaburagi</p>
+                            <p class="timeline-desc">
+                                Completed diploma / pre-university coursework with strong academic performance, achieving a CGPA of 9.56.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Entry 3 -->
+                    <article class="timeline-item timeline-left reveal">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">SSLC / 10th Standard</span>
+                            <h3 class="timeline-title">Secondary School Leaving Certificate</h3>
+                            <p class="timeline-org">Government High School, Kollur, Karnataka</p>
+                            <p class="timeline-desc">
+                                Completed secondary schooling with an aggregate score of 89.28%, building a disciplined foundation in mathematics and science.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             EXPERTISE SECTION — CATEGORIZED SKILLS
+             ========================================================= -->
+        <section id="expertise" class="section expertise-section">
+            <div class="container">
+                <div class="expertise-layout">
+                    <!-- Left Column: Intro + Highlighted Core Areas + Interactive Filter -->
+                    <div class="expertise-sidebar reveal">
+                        <span class="section-eyebrow">02 / Capabilities</span>
+                        <h2 class="section-title">Expertise</h2>
+                        <p class="section-intro">
+                            Technical foundations and collaborative strengths developed through academic coursework and hands-on project building.
+                        </p>
+
+                        <!-- Highlighted Core Foundations -->
+                        <div class="core-highlight">
+                            <h3 class="highlight-label">Primary Academic Focus</h3>
+                            <p class="highlight-text">
+                                Building structured, database-backed web interfaces using <strong>HTML, CSS, JavaScript, and MySQL</strong> alongside core CS fundamentals in <strong>DBMS, Data Structures, C, and Python</strong>.
+                            </p>
+                        </div>
+
+                        <!-- Interactive Category Filter Tabs -->
+                        <div class="skill-filters" role="tablist" aria-label="Filter skills by category">
+                            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Areas</button>
+                            <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming &amp; Core</button>
+                            <button type="button" class="filter-btn" data-filter="web-db" role="tab" aria-selected="false">Web &amp; Databases</button>
+                            <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Soft Skills</button>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Editorial Typography Skill Groups -->
+                    <div class="expertise-grid">
+                        <div class="skill-group reveal" data-category="programming">
+                            <div class="skill-group-header">
+                                <span class="skill-num">01</span>
+                                <h3 class="skill-group-title">Programming Languages</h3>
+                            </div>
+                            <ul class="skill-tags">
+                                <li class="skill-tag">C</li>
+                                <li class="skill-tag">Python</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group reveal" data-category="web-db">
+                            <div class="skill-group-header">
+                                <span class="skill-num">02</span>
+                                <h3 class="skill-group-title">Web Technologies</h3>
+                            </div>
+                            <ul class="skill-tags">
+                                <li class="skill-tag">HTML</li>
+                                <li class="skill-tag">CSS</li>
+                                <li class="skill-tag">JavaScript</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group reveal" data-category="web-db">
+                            <div class="skill-group-header">
+                                <span class="skill-num">03</span>
+                                <h3 class="skill-group-title">Databases</h3>
+                            </div>
+                            <ul class="skill-tags">
+                                <li class="skill-tag">MySQL</li>
+                                <li class="skill-tag">SQL</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group reveal" data-category="programming">
+                            <div class="skill-group-header">
+                                <span class="skill-num">04</span>
+                                <h3 class="skill-group-title">Core Computer Science</h3>
+                            </div>
+                            <ul class="skill-tags">
+                                <li class="skill-tag">DBMS</li>
+                                <li class="skill-tag">Data Structures</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group reveal" data-category="tools">
+                            <div class="skill-group-header">
+                                <span class="skill-num">05</span>
+                                <h3 class="skill-group-title">Development Tools &amp; OS</h3>
+                            </div>
+                            <ul class="skill-tags">
+                                <li class="skill-tag">GitHub</li>
+                                <li class="skill-tag">VS Code</li>
+                                <li class="skill-tag">Windows</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group reveal" data-category="tools">
+                            <div class="skill-group-header">
+                                <span class="skill-num">06</span>
+                                <h3 class="skill-group-title">Professional &amp; Soft Skills</h3>
+                            </div>
+                            <ul class="skill-tags">
+                                <li class="skill-tag">Problem Solving</li>
+                                <li class="skill-tag">Teamwork</li>
+                                <li class="skill-tag">Time Management</li>
+                                <li class="skill-tag">Quick Learning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SELECTED WORK SECTION — EDITORIAL PROJECT GALLERY
+             ========================================================= -->
+        <section id="work" class="section work-section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-eyebrow">03 / Academic Projects</span>
+                    <h2 class="section-title">Selected Work</h2>
+                    <p class="section-intro">
+                        Practical applications built to solve organizational workflows and deliver clean, user-friendly web experiences.
+                    </p>
+                </header>
+
+                <!-- Project 01: Featured Large Editorial Split -->
+                <article class="project-entry project-featured reveal">
+                    <div class="project-visual" aria-hidden="true">
+                        <!-- CSS Architectural UI Illustration: Smart Hostel Management System -->
+                        <div class="mockup-frame mockup-hostel">
+                            <div class="mockup-topbar">
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="mockup-url">hostel-management / records</span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-sidebar">
+                                    <div class="m-bar active"></div>
+                                    <div class="m-bar"></div>
+                                    <div class="m-bar"></div>
+                                    <div class="m-bar"></div>
+                                </div>
+                                <div class="mockup-main">
+                                    <div class="m-header-row">
+                                        <span class="m-pill">Room Allocation</span>
+                                        <span class="m-pill accent">Active Records</span>
+                                    </div>
+                                    <div class="m-grid">
+                                        <div class="m-cell">
+                                            <span class="m-cell-label">Block A &middot; 101</span>
+                                            <span class="m-cell-line"></span>
+                                        </div>
+                                        <div class="m-cell">
+                                            <span class="m-cell-label">Block A &middot; 102</span>
+                                            <span class="m-cell-line"></span>
+                                        </div>
+                                        <div class="m-cell">
+                                            <span class="m-cell-label">Student Directory</span>
+                                            <span class="m-cell-line short"></span>
+                                        </div>
+                                        <div class="m-cell">
+                                            <span class="m-cell-label">MySQL Sync</span>
+                                            <span class="m-cell-line"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-meta-row">
+                            <span class="project-number">PROJECT 01</span>
+                            <span class="project-category">Web &amp; Database System</span>
+                        </div>
+                        <h3 class="project-title">Smart Hostel Management System</h3>
+                        <p class="project-description">
+                            Developed a web-based hostel management system to simplify and organize hostel activities. The system manages student details, room allocation, hostel records, and other essential information efficiently, reducing manual paperwork and providing quick access to student and room records.
+                        </p>
+
+                        <div class="project-contribution">
+                            <h4>Main Contribution</h4>
+                            <p>Designed the web interface and structured database workflows for student record keeping and room allocation.</p>
+                        </div>
+
+                        <ul class="project-tech" aria-label="Technologies used">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>MySQL</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <button type="button" class="project-toggle-btn" aria-expanded="false">
+                                Key Highlights <span aria-hidden="true">+</span>
+                            </button>
+                            <a href="https://github.com/Vidyashree850" target="_blank" rel="noopener noreferrer" class="project-link">
+                                GitHub Profile <span aria-hidden="true">&nearr;</span>
+                            </a>
+                        </div>
+
+                        <div class="project-extra" hidden>
+                            <ul>
+                                <li>Centralizes student details, room allocation, and hostel records.</li>
+                                <li>Minimizes manual administrative effort through structured MySQL storage.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 02: Reversed Offset Editorial Layout -->
+                <article class="project-entry project-secondary reveal">
+                    <div class="project-details">
+                        <div class="project-meta-row">
+                            <span class="project-number">PROJECT 02</span>
+                            <span class="project-category">Interactive Web Application</span>
+                        </div>
+                        <h3 class="project-title">GameHub Development Application</h3>
+                        <p class="project-description">
+                            Developed a web-based gaming application that provides users with an interactive platform to explore and access different games. Focused on a simple, user-friendly interface with organized game information and smooth navigation.
+                        </p>
+
+                        <div class="project-contribution">
+                            <h4>Main Contribution</h4>
+                            <p>Built an intuitive front-end catalogue with organized game metadata and responsive navigation backed by SQL.</p>
+                        </div>
+
+                        <ul class="project-tech" aria-label="Technologies used">
+                            <li>SQL</li>
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <button type="button" class="project-toggle-btn" aria-expanded="false">
+                                Key Highlights <span aria-hidden="true">+</span>
+                            </button>
+                            <a href="https://github.com/Vidyashree850" target="_blank" rel="noopener noreferrer" class="project-link">
+                                GitHub Profile <span aria-hidden="true">&nearr;</span>
+                            </a>
+                        </div>
+
+                        <div class="project-extra" hidden>
+                            <ul>
+                                <li>Interactive platform for discovering and accessing multiple games.</li>
+                                <li>Clean, distraction-free navigation designed for ease of use.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-visual" aria-hidden="true">
+                        <!-- CSS Architectural UI Illustration: GameHub Development Application -->
+                        <div class="mockup-frame mockup-gamehub">
+                            <div class="mockup-topbar">
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="mockup-url">gamehub / explore</span>
+                            </div>
+                            <div class="mockup-game-grid">
+                                <div class="game-tile featured-tile">
+                                    <span class="tile-badge">Featured</span>
+                                    <span class="tile-title">Arcade Hub</span>
+                                </div>
+                                <div class="game-tile">
+                                    <span class="tile-shape circle"></span>
+                                    <span class="tile-line"></span>
+                                </div>
+                                <div class="game-tile">
+                                    <span class="tile-shape square"></span>
+                                    <span class="tile-line"></span>
+                                </div>
+                                <div class="game-tile">
+                                    <span class="tile-shape triangle"></span>
+                                    <span class="tile-line"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BEYOND WORK SECTION — CERTIFICATIONS & PERSONAL PROFILE
+             ========================================================= -->
+        <section id="beyond" class="section beyond-section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-eyebrow">04 / Credentials &amp; Identity</span>
+                    <h2 class="section-title">Beyond Work</h2>
+                    <p class="section-intro">
+                        Verified certifications, continuous learning milestones, and personal background.
+                    </p>
+                </header>
+
+                <div class="beyond-grid">
+                    <!-- Certifications Editorial List -->
+                    <div class="beyond-block reveal">
+                        <h3 class="beyond-heading">Certifications</h3>
+                        <ul class="cert-list">
+                            <li class="cert-item">
+                                <span class="cert-index">01</span>
+                                <div class="cert-info">
+                                    <h4 class="cert-name">Python Programming Certificate</h4>
+                                    <p class="cert-note">Foundational programming concepts, logic building, and Python syntax.</p>
+                                </div>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-index">02</span>
+                                <div class="cert-info">
+                                    <h4 class="cert-name">Cisco Certified Network Associate Certificate</h4>
+                                    <p class="cert-note">Networking fundamentals, connectivity, and network architecture concepts.</p>
+                                </div>
+                            </li>
+                            <li class="cert-item">
+                                <span class="cert-index">03</span>
+                                <div class="cert-info">
+                                    <h4 class="cert-name">National Financial Literacy Quiz</h4>
+                                    <p class="cert-note">Certification in personal finance awareness and literacy fundamentals.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Personal Background & Approach -->
+                    <div class="beyond-block beyond-profile-card reveal">
+                        <h3 class="beyond-heading">Profile &amp; Languages</h3>
+                        <p class="beyond-summary">
+                            Based in Bengaluru, Karnataka, I bring adaptability, quick learning, and collaborative teamwork to every academic and technical challenge.
+                        </p>
+
+                        <dl class="profile-details">
+                            <div class="detail-row">
+                                <dt>Languages Known</dt>
+                                <dd>Kannada, English, Hindi</dd>
+                            </div>
+                            <div class="detail-row">
+                                <dt>Location</dt>
+                                <dd>Bengaluru, Karnataka</dd>
+                            </div>
+                            <div class="detail-row">
+                                <dt>Nationality</dt>
+                                <dd>Indian</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             CONTACT SECTION
+             ========================================================= -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="contact-layout reveal">
+                    <div class="contact-lead">
+                        <span class="section-eyebrow light">05 / Get in Touch</span>
+                        <h2 class="contact-title">Let&rsquo;s build something thoughtful together.</h2>
+                        <p class="contact-invite">
+                            I am currently open to entry-level opportunities, internships, and collaborative engineering projects where I can contribute and continue learning.
+                        </p>
+                        <a href="mailto:vidyashreehonigeri@gmail.com" class="contact-email-cta">
+                            vidyashreehonigeri@gmail.com
+                            <span aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-details-col">
+                        <ul class="contact-links-list">
+                            <li>
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+918660266850" class="contact-value">+91 8660266850</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Bengaluru, Karnataka</span>
+                            </li>
+                            <li>
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/vidyashree-honigeri-a9a2b63b9" target="_blank" rel="noopener noreferrer" class="contact-value">
+                                    linkedin.com/in/vidyashree-honigeri-a9a2b63b9 &nearr;
+                                </a>
+                            </li>
+                            <li>
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/Vidyashree850" target="_blank" rel="noopener noreferrer" class="contact-value">
+                                    github.com/Vidyashree850 &nearr;
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Footer Bar with Back to Top -->
+                <footer class="site-footer">
+                    <p class="footer-copy">&copy; <span id="current-year">2026</span> Vidyashree Honnesh. All rights reserved.</p>
+                    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+                        Back to Top <span aria-hidden="true">&uarr;</span>
+                    </button>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- jQuery CDN & Portfolio Script -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
