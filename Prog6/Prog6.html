@@ -1,0 +1,125 @@
+<html>
+<head>
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: rgb(211, 239, 238);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        input,
+        button {
+            padding: 8px;
+            margin: 5px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        button {
+            background: rgb(117, 117, 172);
+            width: 100px;
+            border-radius: 50px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            color: white;
+            border: none;
+        }
+
+        button:hover {
+            background: rgb(102, 102, 173);
+        }
+        .button{
+            margin-left: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        .cal {
+            /* height: 900px; */
+            background-color: lightpink;
+            width: 400px;
+            border: 2px solid black;
+            border-radius: 50px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="cal">
+        <h3 style="color: peachpuff;">Name : Gayatri <br> USN : 1BI25CS404</h3>
+        <h2>Simple Calculator</h2>
+        <input id="a" type="number" placeholder="First number">
+        <input id="b" type="number" placeholder="Second number">
+
+        <br>
+
+        <!-- Added number buttons -->
+        <div class="button">
+            <button onclick="add(1)">1</button>
+            <button onclick="add(2)">2</button>
+            <button onclick="add(3)">3</button>
+            <button onclick="add(4)">4</button>
+            <button onclick="add(5)">5</button>
+            <button onclick="add(6)">6</button>
+            <button onclick="add(7)">7</button>
+            <button onclick="add(8)">8</button>
+            <button onclick="add(9)">9</button>
+            <button onclick="add(0)">0</button>
+        </div>
+
+        <br>
+
+        <div class="button">
+            <button onclick="cal('+')">Sum</button>
+            <button onclick="cal('-')">Difference</button>
+            <button onclick="cal('*')">Product</button>
+            <button onclick="cal('/')">Quotient</button>
+            <button onclick="cal('%')">Remainder</button>
+            <button onclick="cal('**')">Power</button>
+            <button onclick="cal('sqrt')">Square Root</button>
+            <button onclick="cal('square')">Square</button>
+        </div>
+        <p id="result">Result:</p>
+    </div>
+
+    <script>
+
+        var current = "a";
+
+        function add(n) {
+            document.getElementById(current).value += n;
+        }
+
+        document.getElementById("a").onclick = function() {
+            current = "a";
+        };
+
+        document.getElementById("b").onclick = function() {
+            current = "b";
+        };
+
+        function cal(op) {
+            var a = +document.getElementById("a").value;
+            var b = +document.getElementById("b").value;
+            var r;
+            switch (op) {
+                case '+': r = a + b; break;
+                case '-': r = a - b; break;
+                case '*': r = a * b; break;
+                case '/': r = b == 0 ? "Cannot divide by zero" : a / b; break;
+                case '%': r = b == 0 ? "Cannot divide by zero" : a % b; break;
+                case '**': r = a ** b; break;
+                case 'sqrt': r = a < 0 ? "Invalid input" : Math.sqrt(a); break;
+                case 'square': r = a * a; break;
+            }
+
+            document.getElementById("result").innerHTML = "Result: " + r;
+        }
+    </script>
+</body>
+
+</html>
